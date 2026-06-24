@@ -1,0 +1,23 @@
+.sidebar{
+    width:220px;
+    height:100vh;
+    background:#1f2937;
+    color:white;
+    padding:20px;
+}
+
+ul{
+    list-style:none;
+    padding:0;
+}
+
+li{
+    padding:15px;
+    margin-top:10px;
+    cursor:pointer;
+    border-radius:5px;
+}
+
+li:hover{
+    background:#374151;
+}

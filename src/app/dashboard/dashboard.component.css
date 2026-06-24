@@ -1,0 +1,14 @@
+.dashboard{
+    display:flex;
+    gap:20px;
+    margin-bottom:30px;
+}
+
+.card-box{
+    flex:1;
+    background:#0d6efd;
+    color:white;
+    padding:25px;
+    border-radius:15px;
+    text-align:center;
+}
