@@ -7,7 +7,7 @@ import { Observable } from 'rxjs';
 })
 export class PaymentService {
 
-  readonly baseURL = 'https://localhost:7174/api/Payment'
+  readonly baseURL = 'https://paymentapi-09qk.onrender.com/api/Payment'
 
   constructor(private http: HttpClient) { }
 
